@@ -5,3 +5,5 @@ a{color:#141414}a:hover{color:#2D4BFF}
 .chip{background:#fff;color:#141414}.chip.on{background:#141414;color:#fff}
 .chip:hover{transform:translateY(-2px)}
 html{scroll-behavior:smooth}
+.card[hidden]{display:none!important}
+@media (min-width:1224px){.card{max-width:calc(50% - 12px)}}
